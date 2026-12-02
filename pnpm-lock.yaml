@@ -18,8 +18,8 @@ importers:
         specifier: ^10.6.0
         version: 10.6.0(storybook@10.6.8(prettier@3.8.3)(react@19.2.7))
       '@storybook/html-vite':
-        specifier: ^10.6.0
-        version: 10.6.0(storybook@10.6.8(prettier@3.8.3)(react@19.2.7))(vite@8.3.8(@types/node@25.9.2)(esbuild@0.28.2)(jiti@2.6.1)(less@4.6.4)(yaml@2.9.0))
+        specifier: ^10.6.8
+        version: 10.6.8(storybook@10.6.8(prettier@3.8.3)(react@19.2.7))(vite@8.3.8(@types/node@25.9.2)(esbuild@0.28.2)(jiti@2.6.1)(less@4.6.4)(yaml@2.9.0))
       drupal-attribute:
         specifier: ^1.2.1
         version: 1.2.1
@@ -1090,25 +1090,25 @@ packages:
     peerDependencies:
       storybook: ^10.6.0
 
-  '@storybook/builder-vite@10.6.0':
-    resolution: {integrity: sha512-7zt8tYB6dnSO8fbjUz91MHexGDpf9HrLlA3FAmlVb+2ZL3eWUs499L3I6BDUymcWu7oW5WCBJlB8ERj8ZLLzig==}
+  '@storybook/builder-vite@10.6.8':
+    resolution: {integrity: sha512-prL9t88RSzN3uk8Kzx5LnkqIODhRbwKa0PMryTlIEcew1J1hAiXcCNCJTDM5uhKjTO8s4OSBsCozVozdd+C2TQ==}
     peerDependencies:
-      storybook: ^10.6.0
+      storybook: ^10.6.8
       vite: ^5.0.0 || ^6.0.0 || ^7.0.0 || ^8.0.0
 
   '@storybook/global@5.0.0':
     resolution: {integrity: sha512-FcOqPAXACP0I3oJ/ws6/rrPT9WGhu915Cg8D02a9YxLo0DE9zI+a9A5gRGvmQ09fiWPukqI8ZAEoQEdWUKMQdQ==}
 
-  '@storybook/html-vite@10.6.0':
-    resolution: {integrity: sha512-sOZIQEkwMxGj7t7VeO6Y9+oCLlbTRAkmF72BD3My8FmnzBQDMOv3PtEceiYnS2Z/Crc++Gk48bWan8QPtYpMUQ==}
+  '@storybook/html-vite@10.6.8':
+    resolution: {integrity: sha512-dCVzrsSmwbo6hUyTEAeArAOK7sxrOYaLRiv1pawiYGCyQouGJjq1WXHbCI6PWqbljBbOXCK01y/kklMfYe5+iw==}
     peerDependencies:
-      storybook: ^10.6.0
+      storybook: ^10.6.8
       vite: ^5.0.0 || ^6.0.0 || ^7.0.0 || ^8.0.0
 
-  '@storybook/html@10.6.0':
-    resolution: {integrity: sha512-0qOHgLpq2IZop9yBAQxrjzFJ6RiVAi2jgsc2PrNnBlxYB5e/s34/7HmpWyQ+9Uy2AfjZvMxKCqDK5XDlSrqiiQ==}
+  '@storybook/html@10.6.8':
+    resolution: {integrity: sha512-1UHKInvWq0vnm4RNxdxfi0IBrE5Q4mOhYbBKi5tKt+sxEnEb7tq3en8hEwgGGpdG5xdkTsWesc00IK9HizHYZA==}
     peerDependencies:
-      storybook: ^10.6.0
+      storybook: ^10.6.8
 
   '@storybook/icons@2.2.0':
     resolution: {integrity: sha512-FpUB/xizIrV1ILhCIYFo+TtQNN9YEoLjfcnAW0JtOXL+BcM2aisSysI0B54JMWDnljriXySBHgN6ps4s9lb75A==}
@@ -2943,7 +2943,7 @@ snapshots:
       axe-core: 4.12.0
       storybook: 10.6.8(prettier@3.8.3)(react@19.2.7)
 
-  '@storybook/builder-vite@10.6.0(storybook@10.6.8(prettier@3.8.3)(react@19.2.7))(vite@8.3.8(@types/node@25.9.2)(esbuild@0.28.2)(jiti@2.6.1)(less@4.6.4)(yaml@2.9.0))':
+  '@storybook/builder-vite@10.6.8(storybook@10.6.8(prettier@3.8.3)(react@19.2.7))(vite@8.3.8(@types/node@25.9.2)(esbuild@0.28.2)(jiti@2.6.1)(less@4.6.4)(yaml@2.9.0))':
     dependencies:
       storybook: 10.6.8(prettier@3.8.3)(react@19.2.7)
       ts-dedent: 2.3.0
@@ -2951,14 +2951,14 @@ snapshots:
 
   '@storybook/global@5.0.0': {}
 
-  '@storybook/html-vite@10.6.0(storybook@10.6.8(prettier@3.8.3)(react@19.2.7))(vite@8.3.8(@types/node@25.9.2)(esbuild@0.28.2)(jiti@2.6.1)(less@4.6.4)(yaml@2.9.0))':
+  '@storybook/html-vite@10.6.8(storybook@10.6.8(prettier@3.8.3)(react@19.2.7))(vite@8.3.8(@types/node@25.9.2)(esbuild@0.28.2)(jiti@2.6.1)(less@4.6.4)(yaml@2.9.0))':
     dependencies:
-      '@storybook/builder-vite': 10.6.0(storybook@10.6.8(prettier@3.8.3)(react@19.2.7))(vite@8.3.8(@types/node@25.9.2)(esbuild@0.28.2)(jiti@2.6.1)(less@4.6.4)(yaml@2.9.0))
-      '@storybook/html': 10.6.0(storybook@10.6.8(prettier@3.8.3)(react@19.2.7))
+      '@storybook/builder-vite': 10.6.8(storybook@10.6.8(prettier@3.8.3)(react@19.2.7))(vite@8.3.8(@types/node@25.9.2)(esbuild@0.28.2)(jiti@2.6.1)(less@4.6.4)(yaml@2.9.0))
+      '@storybook/html': 10.6.8(storybook@10.6.8(prettier@3.8.3)(react@19.2.7))
       storybook: 10.6.8(prettier@3.8.3)(react@19.2.7)
       vite: 8.3.8(@types/node@25.9.2)(esbuild@0.28.2)(jiti@2.6.1)(less@4.6.4)(yaml@2.9.0)
 
-  '@storybook/html@10.6.0(storybook@10.6.8(prettier@3.8.3)(react@19.2.7))':
+  '@storybook/html@10.6.8(storybook@10.6.8(prettier@3.8.3)(react@19.2.7))':
     dependencies:
       '@storybook/global': 5.0.0
       storybook: 10.6.8(prettier@3.8.3)(react@19.2.7)
