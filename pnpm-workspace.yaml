@@ -1,2 +1,13 @@
 allowBuilds:
   esbuild: true
+minimumReleaseAgeExclude:
+  - locutus@2.0.40
+  - locutus@3.0.14
+  - locutus@3.0.25
+  - qs@6.15.4
+  - qs@6.16.0
+  - qs@6.16.1
+  - minimatch@11.0.1
+  - glob@13.0.7
+  - glob@14.0.6
+  - minimatch@11.0.8
