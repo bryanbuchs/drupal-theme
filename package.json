@@ -30,7 +30,7 @@
     "husky": "^9.1.7",
     "nano-staged": "^1.0.2",
     "oxfmt": "^0.81.0",
-    "oxlint": "^1.96.0",
+    "oxlint": "^1.97.0",
     "storybook": "^11.0.2",
     "style-dictionary": "^5.8.0",
     "tinyglobby": "^0.2.17",
