@@ -16,10 +16,10 @@ importers:
         version: 21.3.0
       '@storybook/addon-a11y':
         specifier: ^11.0.2
-        version: 11.0.2(storybook@11.0.2(prettier@3.8.3)(react@19.2.7))
+        version: 11.0.2(storybook@11.0.7(prettier@3.8.3)(react@19.2.7))
       '@storybook/html-vite':
         specifier: ^11.0.2
-        version: 11.0.2(storybook@11.0.2(prettier@3.8.3)(react@19.2.7))(vite@8.4.1(@types/node@25.9.2)(esbuild@0.28.2)(jiti@2.7.0)(less@4.6.4)(yaml@2.9.0))
+        version: 11.0.2(storybook@11.0.7(prettier@3.8.3)(react@19.2.7))(vite@8.4.1(@types/node@25.9.2)(esbuild@0.28.2)(jiti@2.7.0)(less@4.6.4)(yaml@2.9.0))
       drupal-attribute:
         specifier: ^1.2.1
         version: 1.2.1
@@ -39,8 +39,8 @@ importers:
         specifier: ^1.97.0
         version: 1.97.0
       storybook:
-        specifier: ^11.0.2
-        version: 11.0.2(prettier@3.8.3)(react@19.2.7)
+        specifier: ^11.0.7
+        version: 11.0.7(prettier@3.8.3)(react@19.2.7)
       style-dictionary:
         specifier: ^5.8.0
         version: 5.8.0(tslib@2.9.1)
@@ -450,12 +450,12 @@ packages:
     peerDependencies:
       tslib: '2'
 
-  '@napi-rs/wasm-runtime@1.2.7':
-    resolution: {integrity: sha512-zJccwplOAbgfZju95IUHazLnx9RAPtPN2YGJXI6UbrgeaR9QfPjGrQL6ERkSAtnVCA4Q+83ApGyaX5zdpCaKkQ==}
+  '@napi-rs/wasm-runtime@1.3.0':
+    resolution: {integrity: sha512-S3gO1nTb64lybyfaHQ4MCRqCvNK34ikSCjkd56vZfSYbOpAHJ+C8Word1j98tZ2J0U8Ao8tG/d4uhSusnNbjNA==}
     engines: {node: ^20.19.0 || ^22.13.0 || >=23.5.0}
     peerDependencies:
-      '@emnapi/core': ^1.7.1 || 2.0.0-beta.2 || 2.0.0-beta.3
-      '@emnapi/runtime': ^1.7.1 || 2.0.0-beta.2 || 2.0.0-beta.3
+      '@emnapi/core': ^1.7.1 || 2.0.0-beta.2 || 2.0.0-beta.3 || 2.0.0-beta.4 || 2.0.0-beta.5 || 2.0.0-beta.6
+      '@emnapi/runtime': ^1.7.1 || 2.0.0-beta.2 || 2.0.0-beta.3 || 2.0.0-beta.4 || 2.0.0-beta.5 || 2.0.0-beta.6
 
   '@oxc-parser/binding-android-arm-eabi@0.155.0':
     resolution: {integrity: sha512-A6xv7hDtnTm+xlZ7utn6rRQpRMJHRhVr3gjRGqlx0RUX84mNk0pAsy6YN/wWhuOTkaZhRrrzaLxf0NfbH77j2w==}
@@ -1729,8 +1729,8 @@ packages:
   safer-buffer@2.1.2:
     resolution: {integrity: sha512-YZo3K82SD7Riyi0E1EQPojLz7kpepnSQI9IyPbHHg1XXXevb5dJI7tpyN2ADxGcQbHG7vcyRHk0cbwqcQriUtg==}
 
-  sax@1.6.1:
-    resolution: {integrity: sha512-42tBVwLWnaQvW5zc4HbZrTuWccECCZfBi92FDuwtqxasH+JbPB3/FOKb1m222K42R4WxuxzzMsTswfzgtSu64Q==}
+  sax@1.8.1:
+    resolution: {integrity: sha512-eeTfYeNqx5qwVmnVcjreqzKR0tI7o/eTIKSEUjD3Wwje1jnjM0tJSvt4uCgn3HuXbBe7gC58sGhMklF6uCSOpQ==}
     engines: {node: '>=11.0.0'}
 
   semver@5.7.3:
@@ -1770,8 +1770,8 @@ packages:
     resolution: {integrity: sha512-UjgapumWlbMhkBgzT7Ykc5YXUT46F0iKu8SGXq0bcwP5dz/h0Plj6enJqjz1Zbq2l5WaqYnrVbwWOWMyF3F47g==}
     engines: {node: '>=0.10.0'}
 
-  storybook@11.0.2:
-    resolution: {integrity: sha512-ds97oE8blz9HyWBpSxHe8e3jMMXKCbcOcYyypQ+pPno/jd1+iBaqIk7J9nc/NLtqPNO1XGvgFntBMIh5OJjcCQ==}
+  storybook@11.0.7:
+    resolution: {integrity: sha512-3oejecD4iSB2OZEU60J9rETtvFzcUV0B9KunnAqbBDLd8sQLvESdJXNfJzqUNiFVVrpp9UhQ6Qvbj6UVTjXWIg==}
     hasBin: true
     peerDependencies:
       '@types/react': ^18.0.0 || ^19.0.0
@@ -2318,7 +2318,7 @@ snapshots:
       '@jsonjoy.com/codegen': 17.67.0(tslib@2.9.1)
       tslib: 2.9.1
 
-  '@napi-rs/wasm-runtime@1.2.7(@emnapi/core@1.11.0)(@emnapi/runtime@1.11.0)':
+  '@napi-rs/wasm-runtime@1.3.0(@emnapi/core@1.11.0)(@emnapi/runtime@1.11.0)':
     dependencies:
       '@emnapi/core': 1.11.0
       '@emnapi/runtime': 1.11.0
@@ -2438,7 +2438,7 @@ snapshots:
     dependencies:
       '@emnapi/core': 1.11.0
       '@emnapi/runtime': 1.11.0
-      '@napi-rs/wasm-runtime': 1.2.7(@emnapi/core@1.11.0)(@emnapi/runtime@1.11.0)
+      '@napi-rs/wasm-runtime': 1.3.0(@emnapi/core@1.11.0)(@emnapi/runtime@1.11.0)
     optional: true
 
   '@oxc-resolver/binding-win32-arm64-msvc@11.21.2':
@@ -2619,28 +2619,28 @@ snapshots:
 
   '@simple-libs/stream-utils@2.0.0': {}
 
-  '@storybook/addon-a11y@11.0.2(storybook@11.0.2(prettier@3.8.3)(react@19.2.7))':
+  '@storybook/addon-a11y@11.0.2(storybook@11.0.7(prettier@3.8.3)(react@19.2.7))':
     dependencies:
       axe-core: 4.12.0
-      storybook: 11.0.2(prettier@3.8.3)(react@19.2.7)
+      storybook: 11.0.7(prettier@3.8.3)(react@19.2.7)
 
-  '@storybook/builder-vite@11.0.2(storybook@11.0.2(prettier@3.8.3)(react@19.2.7))(vite@8.4.1(@types/node@25.9.2)(esbuild@0.28.2)(jiti@2.7.0)(less@4.6.4)(yaml@2.9.0))':
+  '@storybook/builder-vite@11.0.2(storybook@11.0.7(prettier@3.8.3)(react@19.2.7))(vite@8.4.1(@types/node@25.9.2)(esbuild@0.28.2)(jiti@2.7.0)(less@4.6.4)(yaml@2.9.0))':
     dependencies:
-      storybook: 11.0.2(prettier@3.8.3)(react@19.2.7)
+      storybook: 11.0.7(prettier@3.8.3)(react@19.2.7)
       vite: 8.4.1(@types/node@25.9.2)(esbuild@0.28.2)(jiti@2.7.0)(less@4.6.4)(yaml@2.9.0)
 
   '@storybook/global@5.0.0': {}
 
-  '@storybook/html-vite@11.0.2(storybook@11.0.2(prettier@3.8.3)(react@19.2.7))(vite@8.4.1(@types/node@25.9.2)(esbuild@0.28.2)(jiti@2.7.0)(less@4.6.4)(yaml@2.9.0))':
+  '@storybook/html-vite@11.0.2(storybook@11.0.7(prettier@3.8.3)(react@19.2.7))(vite@8.4.1(@types/node@25.9.2)(esbuild@0.28.2)(jiti@2.7.0)(less@4.6.4)(yaml@2.9.0))':
     dependencies:
-      '@storybook/builder-vite': 11.0.2(storybook@11.0.2(prettier@3.8.3)(react@19.2.7))(vite@8.4.1(@types/node@25.9.2)(esbuild@0.28.2)(jiti@2.7.0)(less@4.6.4)(yaml@2.9.0))
-      '@storybook/html': 11.0.2(storybook@11.0.2(prettier@3.8.3)(react@19.2.7))
-      storybook: 11.0.2(prettier@3.8.3)(react@19.2.7)
+      '@storybook/builder-vite': 11.0.2(storybook@11.0.7(prettier@3.8.3)(react@19.2.7))(vite@8.4.1(@types/node@25.9.2)(esbuild@0.28.2)(jiti@2.7.0)(less@4.6.4)(yaml@2.9.0))
+      '@storybook/html': 11.0.2(storybook@11.0.7(prettier@3.8.3)(react@19.2.7))
+      storybook: 11.0.7(prettier@3.8.3)(react@19.2.7)
       vite: 8.4.1(@types/node@25.9.2)(esbuild@0.28.2)(jiti@2.7.0)(less@4.6.4)(yaml@2.9.0)
 
-  '@storybook/html@11.0.2(storybook@11.0.2(prettier@3.8.3)(react@19.2.7))':
+  '@storybook/html@11.0.2(storybook@11.0.7(prettier@3.8.3)(react@19.2.7))':
     dependencies:
-      storybook: 11.0.2(prettier@3.8.3)(react@19.2.7)
+      storybook: 11.0.7(prettier@3.8.3)(react@19.2.7)
       ts-dedent: 2.3.0
 
   '@storybook/icons@2.2.0(react@19.2.7)':
@@ -3119,7 +3119,7 @@ snapshots:
   needle@3.5.0:
     dependencies:
       iconv-lite: 0.6.3
-      sax: 1.6.1
+      sax: 1.8.1
     optional: true
 
   object-inspect@1.14.0: {}
@@ -3330,7 +3330,7 @@ snapshots:
   safer-buffer@2.1.2:
     optional: true
 
-  sax@1.6.1:
+  sax@1.8.1:
     optional: true
 
   semver@5.7.3:
@@ -3380,7 +3380,7 @@ snapshots:
   source-map@0.6.1:
     optional: true
 
-  storybook@11.0.2(prettier@3.8.3)(react@19.2.7):
+  storybook@11.0.7(prettier@3.8.3)(react@19.2.7):
     dependencies:
       '@storybook/global': 5.0.0
       '@storybook/icons': 2.2.0(react@19.2.7)
